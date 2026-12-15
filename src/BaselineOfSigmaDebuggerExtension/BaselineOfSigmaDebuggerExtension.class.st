@@ -14,5 +14,5 @@ BaselineOfSigmaDebuggerExtension >> baseline: spec [
 	<baseline>
 	spec for: #common do: [
 			spec baseline: 'AIChatPharo' with: [ spec repository: 'github://pharo-llm/chatpharo:main/src' ].
-			spec package: 'SigmaDebuggerExtension' with: [ spec requires: #( 'AIChatPharo' ) ] ]
+			spec package: 'SigmaDebuggerExtension' with: [ spec requires: #( "'AIChatPharo'" ) ] ]
 ]
